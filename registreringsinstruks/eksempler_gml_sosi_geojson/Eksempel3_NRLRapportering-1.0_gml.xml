@@ -1,0 +1,16 @@
+﻿<gml:featureMembers>
+  <app:NrlPunkt gml:id="NrlPunkt_bd4bef09-8e4f-448e-bac2-931152e31ae9">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>bd4bef09-8e4f-448e-bac2-931152e31ae9</app:komponentident>
+    <app:vertikalAvstand>45.5</app:vertikalAvstand>
+	<app:luftfartshinderlyssetting>lavintensitetTypeB</app:luftfartshinderlyssetting>
+    <app:høydereferanse>fot</app:høydereferanse>
+    <app:punktType>kran</app:punktType>
+    <app:posisjon>
+      <gml:Point gml:id="geom_c616ab8d-a8bc-4b30-a325-c5c30eefac41">
+        <gml:pos srsDimension="3">10.7576769 59.9073006 3.1</gml:pos>
+      </gml:Point>
+    </app:posisjon>
+  </app:NrlPunkt>
+</gml:featureMembers>

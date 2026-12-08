@@ -1,0 +1,145 @@
+{
+    "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          612618.87,
+          6651236.47
+        ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "0",
+        "komponentident": "b198d783-f119-42f2-abc8-177936548e9e",
+        "mastType": "taubanemast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          612632.13,
+          6651222.37
+        ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "0",
+        "komponentident": "bc164ff5-6c5f-4923-815a-d3105919b90d",
+        "mastType": "taubanemast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          612665.06,
+          6651186.84
+        ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "0",
+        "komponentident": "f844f962-8161-4cff-a189-b8d4b194f58c",
+        "mastType": "taubanemast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          612701.77,
+          6651146.75
+        ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "0",
+        "komponentident": "3a75423c-f762-4390-9bdf-dde7f9f12f39",
+        "mastType": "taubanemast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          612745.01,
+          6651100.35
+        ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "0",
+        "komponentident": "73794cfe-a0c4-487d-a781-fc9b17d0f3b0",
+        "mastType": "taubanemast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          612776.74,
+          6651065.99
+        ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "0",
+        "komponentident": "1a6b0cb6-67f2-48f9-a237-1463f5ead837",
+        "mastType": "taubanemast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            612618.87,
+            6651236.47
+          ],
+          [
+            612632.13,
+            6651222.37
+          ],
+          [
+            612665.06,
+            6651186.84
+          ],
+          [
+            612701.77,
+            6651146.75
+          ],
+          [
+            612745.01,
+            6651100.35
+          ],
+          [
+            612776.74,
+            6651065.99
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "NrlLuftspenn",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "0",
+        "komponentident": "e695714a-0ef1-44b9-bf85-65417f23561f",
+        "luftspennType": "stolheis"
+      }
+    }
+  ]
+}   

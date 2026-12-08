@@ -1,0 +1,21 @@
+{
+	"features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [ 393953.767, 6705275.852 ],
+          [ 393926.0, 6705239.858 ]
+        ]
+      },
+      "properties": {
+        "featureType": "NrlLuftspenn",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+        "komponentident": "aac94c70-32b3-4e5d-9676-ba82fb145970",
+        "luftspennType": "ekom"
+      }
+    }
+  ]
+}   

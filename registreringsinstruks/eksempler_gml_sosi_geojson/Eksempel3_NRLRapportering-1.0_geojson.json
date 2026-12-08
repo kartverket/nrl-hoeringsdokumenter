@@ -1,0 +1,21 @@
+{
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 10.7576769, 59.9073006, 3.1]
+            },
+            "properties": {
+                "featureType": "NrlPunkt",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "bd4bef09-8e4f-448e-bac2-931152e31ae9",
+                "vertikalAvstand": 45.5,
+                "luftfartshinderlyssetting": "lavintensitetTypeB",
+                "høydereferanse": "fot",
+                "punktType": "kran"
+            }
+        }
+    ]
+}   

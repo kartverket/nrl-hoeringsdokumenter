@@ -1,0 +1,17 @@
+﻿<gml:featureMembers>
+ <app:NrlLuftspenn gml:id="NrlLuftspenn_aac94c70-32b3-4e5d-9676-ba82fb145970">
+  <app:status>eksisterende</app:status>
+  <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+  <app:komponentident>aac94c70-32b3-4e5d-9676-ba82fb145970</app:komponentident>
+  <app:luftspennType>ekom</app:luftspennType>
+  <app:beliggenhet>
+   <gml:Curve gml:id="geom_7264d4b1-4fce-4c58-b086-ebef0f21ed7a">
+    <gml:segments>
+     <gml:LineStringSegment interpolation="linear">
+      <gml:posList srsDimension="2">393953.767 6705275.852 393926.000 6705239.858</gml:posList>
+     </gml:LineStringSegment>
+    </gml:segments>
+   </gml:Curve>
+  </app:beliggenhet>
+ </app:NrlLuftspenn>
+</gml:featureMembers>

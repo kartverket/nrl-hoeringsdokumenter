@@ -1,0 +1,22 @@
+{
+	"features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [ 394012.201, 6705353.466 ],
+          [ 393983.609, 6705315.217 ],
+          [ 393953.767, 6705275.852 ]
+        ]
+      },
+      "properties": {
+        "featureType": "NrlLuftspenn",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+        "komponentident": "e917fce9-cfc6-4593-8009-cfe5763b8dd0",
+        "luftspennType": "lavspent"
+      }
+    }
+  ]
+}   

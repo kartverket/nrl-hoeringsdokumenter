@@ -1,0 +1,20 @@
+{
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 389531.85, 6730426.71, 369.80]
+            },
+            "properties": {
+                "featureType": "NrlMast",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "2d36b7b4-19d4-4f88-a398-e2f4b26b8923",
+                "vertikalAvstand": 18,
+                "høydereferanse": "fot",
+                "mastType": "belysningsmast"
+            }
+        }
+    ]
+}   

@@ -1,0 +1,17 @@
+﻿<gml:featureMembers>
+ <app:NrlLuftspenn gml:id="NrlLuftspenn_e917fce9-cfc6-4593-8009-cfe5763b8dd0">
+  <app:status>eksisterende</app:status>
+  <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+  <app:komponentident>e917fce9-cfc6-4593-8009-cfe5763b8dd0</app:komponentident>
+  <app:luftspennType>lavspent</app:luftspennType>
+  <app:beliggenhet>
+   <gml:Curve gml:id="geom_cde9effb-7554-42a2-b164-b90094d67d56">
+    <gml:segments>
+     <gml:LineStringSegment interpolation="linear">
+      <gml:posList srsDimension="2">394012.201 6705353.466 393983.609 6705315.217 393953.767 6705275.852</gml:posList>
+     </gml:LineStringSegment>
+    </gml:segments>
+   </gml:Curve>
+  </app:beliggenhet>
+ </app:NrlLuftspenn>
+</gml:featureMembers>

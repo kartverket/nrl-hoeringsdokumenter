@@ -1,0 +1,15 @@
+﻿<gml:featureMembers>
+  <app:NrlMast gml:id="NrlMast_2d36b7b4-19d4-4f88-a398-e2f4b26b8923">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>2d36b7b4-19d4-4f88-a398-e2f4b26b8923</app:komponentident>
+	<app:vertikalAvstand>18</app:vertikalAvstand>
+    <app:høydereferanse>fot</app:høydereferanse>
+    <app:mastType>belysningsmast</app:mastType>
+    <app:posisjon>
+      <gml:Point gml:id="geom_ce7d8fc8-e9fa-4301-a9be-9bd1cf1c0f4f">
+        <gml:pos srsDimension="3">389531.85 6730426.71 369.80</gml:pos>
+      </gml:Point>
+    </app:posisjon>
+  </app:NrlMast>
+</gml:featureMembers>

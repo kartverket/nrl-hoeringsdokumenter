@@ -1,0 +1,79 @@
+{
+	"features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [ 394012.201, 6705353.466 ],
+          [ 393983.609, 6705315.217 ],
+          [ 393953.767, 6705275.852 ],
+          [ 393926.0, 6705239.858 ]
+        ]
+      },
+      "properties": {
+        "featureType": "NrlLuftspenn",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+        "komponentident": "dc080482-6565-40bb-b160-b75682966410",
+        "luftspennType": "lavspent"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ 394012.201, 6705353.466 ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+        "komponentident": "6c7f4952-7c67-47de-8643-60b70d519eb9",
+        "mastType": "lavspentmast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ 393953.767, 6705275.852 ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+        "komponentident": "b986fbf3-d589-4f62-8f99-ee6a57157a70",
+        "mastType": "lavspentmast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ 393983.609, 6705315.217 ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+        "komponentident": "62008178-f6e7-412c-81fb-30f9080f3586",
+        "mastType": "lavspentmast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ 393926.0, 6705239.858 ]
+      },
+      "properties": {
+        "featureType": "NrlMast",
+        "status": "eksisterende",
+        "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+        "komponentident": "1130f443-57f4-4109-9ad9-3cc5a1942416",
+        "mastType": "lavspentmast"
+      }
+    }
+  ]
+}   

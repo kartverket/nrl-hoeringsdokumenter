@@ -1,0 +1,4 @@
+﻿..TRANSPAR
+...KOORDSYS 22
+...ORIGO-NØ 0  0
+...ENHET 0.01

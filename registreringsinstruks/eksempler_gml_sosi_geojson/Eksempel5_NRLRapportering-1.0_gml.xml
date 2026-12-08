@@ -1,0 +1,50 @@
+﻿<gml:featureMembers>
+  <app:NrlLuftspenn gml:id="NrlLuftspenn_9f02c6bf-c3c5-4658-a559-99b0ef5284b8">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>9f02c6bf-c3c5-4658-a559-99b0ef5284b8</app:komponentident>
+    <app:luftspennType>lavspent</app:luftspennType>
+    <app:beliggenhet>
+      <gml:Curve gml:id="geom_762b82c7-6c74-4fa7-a92a-9197665c86e7">
+       <gml:segments>
+        <gml:LineStringSegment interpolation="linear">
+         <gml:posList srsDimension="2">64816.20 6730160.61 64784.17 6730125.05 64750.79 6730088.49</gml:posList>
+        </gml:LineStringSegment>
+       </gml:segments>
+      </gml:Curve>
+    </app:beliggenhet>
+  </app:NrlLuftspenn>
+  <app:NrlMast gml:id="NrlMast_14e28956-49cf-49ae-8aa7-e5083634a1df">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>14e28956-49cf-49ae-8aa7-e5083634a1df</app:komponentident>
+    <app:mastType>lavspentmast</app:mastType>
+    <app:posisjon>
+      <gml:Point gml:id="geom_0cf78be7-da1b-4b3a-a936-90d64119d393">
+        <gml:pos srsDimension="2">64816.20 6730160.61</gml:pos>
+      </gml:Point>
+    </app:posisjon>
+  </app:NrlMast>
+  <app:NrlMast gml:id="NrlMast_b9be5ed8-3a89-446f-b1fa-b571ad7c4a93">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>b9be5ed8-3a89-446f-b1fa-b571ad7c4a93</app:komponentident>
+    <app:mastType>lavspentmast</app:mastType>
+    <app:posisjon>
+      <gml:Point gml:id="geom_ef6055b5-b538-49a3-bc61-6168b9f62f15">
+        <gml:pos srsDimension="2">64750.79 6730088.49</gml:pos>
+      </gml:Point>
+    </app:posisjon>
+  </app:NrlMast>
+  <app:NrlMast gml:id="NrlMast_89da3f78-3d71-457d-915b-ee5e3e35b65f">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>89da3f78-3d71-457d-915b-ee5e3e35b65f</app:komponentident>
+    <app:mastType>lavspentmast</app:mastType>
+    <app:posisjon>
+      <gml:Point gml:id="geom_20887a7b-ae82-4d85-bf98-dc2eb6f3a569">
+        <gml:pos srsDimension="2">64784.17 6730125.05</gml:pos>
+      </gml:Point>
+    </app:posisjon>
+  </app:NrlMast>
+</gml:featureMembers>

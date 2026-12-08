@@ -1,0 +1,20 @@
+﻿<gml:featureMembers>
+  <app:NrlLinje gml:id="NrlLinje_0b38d513-4e4b-495e-9535-9f5e15c0d6d6">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>0b38d513-4e4b-495e-9535-9f5e15c0d6d6</app:komponentident>
+    <app:vertikalAvstand>52</app:vertikalAvstand>
+	<app:luftfartshinderlyssetting>lyssatt</app:luftfartshinderlyssetting>
+    <app:høydereferanse>topp</app:høydereferanse>
+    <app:linjeType>bru</app:linjeType>
+    <app:beliggenhet>
+      <gml:Curve gml:id="geom_180e31f6-2558-4d9e-9aea-443df420df7d">
+       <gml:segments>
+        <gml:LineStringSegment interpolation="linear">
+         <gml:posList srsDimension="3">64816.20 6730160.61 193.25 64795.33 6730105.25 193.25</gml:posList>
+        </gml:LineStringSegment>
+       </gml:segments>
+      </gml:Curve>
+    </app:beliggenhet>
+  </app:NrlLinje>
+</gml:featureMembers>

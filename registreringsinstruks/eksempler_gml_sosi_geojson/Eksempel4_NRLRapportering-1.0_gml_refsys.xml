@@ -1,0 +1,6 @@
+﻿<gml:boundedBy>
+  <gml:Envelope srsName="EPSG:5973" srsDimension="3">
+    <gml:lowerCorner>64795.33 6730105.25 193.25</gml:lowerCorner>
+    <gml:upperCorner>64816.20 6730160.61 193.25</gml:upperCorner>
+  </gml:Envelope>
+</gml:boundedBy>

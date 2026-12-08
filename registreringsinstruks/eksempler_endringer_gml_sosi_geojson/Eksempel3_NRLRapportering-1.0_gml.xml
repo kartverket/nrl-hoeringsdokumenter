@@ -1,0 +1,26 @@
+﻿<gml:featureMembers>
+  <app:NrlMast gml:id="NrlMast_8bdfef48-cbcc-49a8-872e-ceed44ec34b7">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>81d90a03-976e-45ba-8390-c22503a8c6d5</app:komponentident>
+    <app:navn>Mast 3000</app:navn>
+	<app:vertikalAvstand>45</app:vertikalAvstand>
+	<app:luftfartshinderlyssetting>lavintensitetTypeA</app:luftfartshinderlyssetting>
+    <app:datafangstdato>2023-04-27</app:datafangstdato>
+	<app:kvalitet>
+		<app:Posisjonskvalitet>
+        <app:datafangstmetode>lan</app:datafangstmetode>
+        <app:nøyaktighet>30</app:nøyaktighet>
+        <app:datafangstmetodeHøyde>lan</app:datafangstmetodeHøyde>
+        <app:nøyaktighetHøyde>30</app:nøyaktighetHøyde>
+        </app:Posisjonskvalitet>
+    </app:kvalitet>
+    <app:høydereferanse>fot</app:høydereferanse>
+    <app:mastType>telemast</app:mastType>
+    <app:posisjon>
+      <gml:Point gml:id="geom_65a2ae53-8538-4fb4-a454-3b0a925eb510">
+        <gml:pos srsDimension="3">513645.72 6599763.69 352.29</gml:pos>
+      </gml:Point>
+    </app:posisjon>
+  </app:NrlMast>
+</gml:featureMembers>

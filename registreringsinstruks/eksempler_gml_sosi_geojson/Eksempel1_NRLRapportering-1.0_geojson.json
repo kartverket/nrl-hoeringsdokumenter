@@ -1,0 +1,97 @@
+{
+	"features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [ 64816.20, 6730060.61, -99999.00],
+                    [ 64784.17, 6730025.05, -99999.00],
+                    [ 64750.79, 6729988.49, -99999.00]
+                ]
+            },
+            "properties": {
+                "featureType": "NrlLuftspenn",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "fc35b4ec-8820-45eb-acf7-ac194a8b8e4b",
+                "luftspennType": "lavspent"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [ 64750.79, 6729988.49, 153.12],
+                    [ 64679.50, 6729913.71, 155.69]
+                ]
+            },
+            "properties": {
+                "featureType": "NrlLuftspenn",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "f62ebea8-61ec-46ab-b110-00e0bd05013b",
+                "vertikalAvstand": 16.5,
+                "høydereferanse": "topp",
+                "luftspennType": "lavspent"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 64816.20, 6730060.61, -99999.00]
+            },
+            "properties": {
+                "featureType": "NrlMast",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "9120dda2-384b-46c2-8b57-5d7bb7f2bb0d",
+                "mastType": "lavspentmast"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 64750.79, 6729988.49, -99999.00]
+            },
+            "properties": {
+                "featureType": "NrlMast",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "af90322a-17fb-41ef-a250-6fea2d0d5aad",
+                "mastType": "lavspentmast"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 64784.17, 6730025.05, -99999.00]
+            },
+            "properties": {
+                "featureType": "NrlMast",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "fbec3e74-b105-48e3-8ee5-fa5f482af61d",
+                "mastType": "lavspentmast"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 64679.50, 6729913.71, -99999.00]
+            },
+            "properties": {
+                "featureType": "NrlMast",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "4d5dd35b-6fe2-4790-8dba-aa0269f001de",
+                "mastType": "lavspentmast"
+            }
+        }
+    ]
+}   

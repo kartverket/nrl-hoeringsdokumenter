@@ -1,0 +1,78 @@
+﻿<gml:featureMembers>
+  <app:NrlLuftspenn gml:id="NrlLuftspenn_ecd86cbb-e9f2-44c6-88f7-221517ccdd11">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>ecd86cbb-e9f2-44c6-88f7-221517ccdd11</app:komponentident>
+    <app:vertikalAvstand>35</app:vertikalAvstand>
+    <app:høydereferanse>topp</app:høydereferanse>
+    <app:luftspennType>høgspent</app:luftspennType>
+    <app:beliggenhet>
+      <gml:Curve gml:id="geom_770e60d6-4cb0-4716-8c09-4fd13716ac75">
+       <gml:segments>
+        <gml:LineStringSegment interpolation="linear">
+         <gml:posList srsDimension="3">65622.975 6730050.293 376.000 65515.402 6729879.527 250.000</gml:posList>
+        </gml:LineStringSegment>
+       </gml:segments>
+      </gml:Curve>
+    </app:beliggenhet>
+  </app:NrlLuftspenn> 
+  <app:NrlLuftspenn gml:id="NrlLuftspenn_8ca7c4e1-120a-43e5-8763-15ea7fd287eb">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>8ca7c4e1-120a-43e5-8763-15ea7fd287eb</app:komponentident>
+    <app:vertikalAvstand>156</app:vertikalAvstand>
+    <app:luftfartshindermerking>markør</app:luftfartshindermerking>
+    <app:høydereferanse>topp</app:høydereferanse>
+    <app:luftspennType>høgspent</app:luftspennType>
+    <app:beliggenhet>
+      <gml:Curve gml:id="geom_49b45ada-73c1-4f94-8ad0-f153048ebe78">
+       <gml:segments>
+        <gml:LineStringSegment interpolation="linear">
+         <gml:posList srsDimension="3">65515.402 6729879.527 250.000 63948.973 6728696.503 242.000</gml:posList>
+        </gml:LineStringSegment>
+       </gml:segments>
+      </gml:Curve>
+    </app:beliggenhet>
+  </app:NrlLuftspenn> 
+  <app:NrlMast gml:id="NrlMast_6093862c-b64f-4558-9b21-b22707a33a97">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>6093862c-b64f-4558-9b21-b22707a33a97</app:komponentident>
+    <app:vertikalAvstand>30</app:vertikalAvstand>
+    <app:luftfartshindermerking>fargemerking</app:luftfartshindermerking>
+    <app:høydereferanse>topp</app:høydereferanse>
+    <app:mastType>høgspentmast</app:mastType>
+    <app:posisjon>
+      <gml:Point gml:id="geom_69947e54-d081-49df-b629-6e2f2e1e720f">
+        <gml:pos srsDimension="3">63948.973 6728696.503 242.000</gml:pos>
+      </gml:Point>
+    </app:posisjon>
+  </app:NrlMast>
+  <app:NrlMast gml:id="NrlMast_1f681e00-33c9-4e06-a9aa-2471bafff6ae">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>1f681e00-33c9-4e06-a9aa-2471bafff6ae</app:komponentident>
+    <app:vertikalAvstand>20</app:vertikalAvstand>
+    <app:høydereferanse>topp</app:høydereferanse>
+    <app:mastType>høgspentmast</app:mastType>
+    <app:posisjon>
+      <gml:Point gml:id="geom_54c2224f-0227-4729-a4e6-159f0a2a1837">
+        <gml:pos srsDimension="3">65622.975 6730050.293 376.000</gml:pos>
+      </gml:Point>
+    </app:posisjon>
+  </app:NrlMast>
+  <app:NrlMast gml:id="NrlMast_426cd51b-30cc-4cca-a68a-ee8feee386a2">
+    <app:status>eksisterende</app:status>
+    <app:verifisertRapporteringsnøyaktighet>20230101_5-1</app:verifisertRapporteringsnøyaktighet>
+    <app:komponentident>426cd51b-30cc-4cca-a68a-ee8feee386a2</app:komponentident>
+    <app:vertikalAvstand>25</app:vertikalAvstand>
+    <app:luftfartshindermerking>fargemerking</app:luftfartshindermerking>
+    <app:høydereferanse>topp</app:høydereferanse>
+    <app:mastType>høgspentmast</app:mastType>
+    <app:posisjon>
+      <gml:Point gml:id="geom_7996e1e8-c426-4dbb-825c-03a4db6af1af">
+        <gml:pos srsDimension="3">65515.402 6729879.527 250.000</gml:pos>
+      </gml:Point>
+    </app:posisjon>
+  </app:NrlMast>
+</gml:featureMembers>

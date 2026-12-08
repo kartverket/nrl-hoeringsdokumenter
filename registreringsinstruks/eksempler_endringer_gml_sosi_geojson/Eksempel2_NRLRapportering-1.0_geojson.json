@@ -1,0 +1,28 @@
+{
+	"features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 513645.72, 6599763.69, 352.29]
+            },
+            "properties": {
+                "featureType": "NrlMast",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "81d90a03-976e-45ba-8390-c22503a8c6d5",
+                "navn": "Mast 3000",
+                "vertikalAvstand": 45,
+                "datafangstdato": "2023-04-27",
+                "kvalitet": {
+                    "datafangstmetode": "lan",
+                    "nøyaktighet": 30,
+                    "datafangstmetodeHøyde": "lan",
+                    "nøyaktighetHøyde": 30
+                },
+                "høydereferanse": "fot",
+                "mastType": "telemast"
+            }
+        }
+    ]
+}   

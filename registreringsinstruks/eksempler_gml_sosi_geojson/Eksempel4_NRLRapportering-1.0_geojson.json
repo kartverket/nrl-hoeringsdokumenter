@@ -1,0 +1,24 @@
+{
+     "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [ 64816.20, 6730160.61, 193.25],
+                    [ 64795.33, 6730105.25, 193.25]
+                ]
+            },
+            "properties": {
+                "featureType": "NrlLinje",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "0b38d513-4e4b-495e-9535-9f5e15c0d6d6",
+                "vertikalAvstand": 52,
+                "luftfartshinderlyssetting": "lyssatt",
+                "høydereferanse": "topp",
+                "linjeType": "bru"
+            }
+        }
+    ]
+}   

@@ -1,0 +1,93 @@
+{
+	"features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [ 65622.975, 6730050.293, 376.000],
+                    [ 65515.402, 6729879.527, 250.000]
+                ]
+            },
+            "properties": {
+                "featureType": "NrlLuftspenn",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "ecd86cbb-e9f2-44c6-88f7-221517ccdd11",
+                "vertikalAvstand": 35,
+                "høydereferanse": "topp",
+                "luftspennType": "høgspent"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [ 65515.402, 6729879.527, 250.000],
+                    [ 63948.973, 6728696.503, 242.000]
+                ]
+            },
+            "properties": {
+                "featureType": "NrlLuftspenn",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "8ca7c4e1-120a-43e5-8763-15ea7fd287eb",
+                "vertikalAvstand": 156,
+                "luftfartshindermerking": "markør",
+                "høydereferanse": "topp",
+                "luftspennType": "høgspent"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 63948.973, 6728696.503, 242.000]
+            },
+            "properties": {
+                "featureType": "NrlMast",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "6093862c-b64f-4558-9b21-b22707a33a97",
+                "vertikalAvstand": 30,
+                "luftfartshindermerking": "fargemerking",
+                "høydereferanse": "topp",
+                "mastType": "høgspentmast"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 65622.975, 6730050.293, 376.000]
+            },
+            "properties": {
+                "featureType": "NrlMast",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "1f681e00-33c9-4e06-a9aa-2471bafff6ae",
+                "vertikalAvstand": 20,
+                "høydereferanse": "topp",
+                "mastType": "høgspentmast"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [ 65515.402, 6729879.527, 250.000]
+            },
+            "properties": {
+                "featureType": "NrlMast",
+                "status": "eksisterende",
+                "verifisertRapporteringsnøyaktighet": "20230101_5-1",
+                "komponentident": "426cd51b-30cc-4cca-a68a-ee8feee386a2",
+                "vertikalAvstand": 25,
+                "luftfartshindermerking": "fargemerking",
+                "høydereferanse": "topp",
+                "mastType": "høgspentmast"
+            }
+        }
+    ]
+}   

@@ -1,0 +1,6 @@
+﻿<gml:boundedBy>
+  <gml:Envelope srsName="http://www.opengis.net/def/crs/EPSG/0/5972" srsDimension="3">
+    <gml:lowerCorner>389530.00 6730426.00 369.00</gml:lowerCorner>
+    <gml:upperCorner>389532.00 6730427.00 370.00</gml:upperCorner>
+  </gml:Envelope>
+</gml:boundedBy>
