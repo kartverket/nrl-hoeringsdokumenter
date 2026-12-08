@@ -1,9 +1,9 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: Maler-for-SOSI-standarder-og-produktspesifikasjoner
+  name: NRL høringsdokumenter
 spec:
   type: documentation
-  owner: standardisering
+  owner: nasjonalt_register_for_luftfartshindre
   lifecycle: production
-  system: standardisering
+  system: system:default/nrl
